@@ -1,0 +1,51 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #3f3f3f;
+}
+
+/* .card {
+    width: 290px;
+    height: 100px;
+    border-radius: 30px;
+    background: #e0e0e0;
+    box-shadow: 15px 15px 30px #bebebe,
+               -15px -15px 30px #ffffff;
+  }
+
+  .expense-item{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-item: center;
+   padding: 1.5rem;
+
+  }
+
+  .expense-item-description{
+    
+    display: flex;
+
+    jutify-content: center;
+    flex-direction: column;
+    margin-left: 25px;
+
+
+   
+  }
+
+  .expense-item-price{
+   margin-left: 25px;
+
+  } */
